@@ -1,0 +1,36 @@
+h1 {color:rgb(47, 117, 47); text-align: center;font-size: 35px;font-family:monospace}
+h2 {color:rgb(35, 116, 111); text-align: center;font-size: 28px;font-family: monospace;}
+body {background-color: rgb(213, 247, 235);}
+ul {color: rgba(22, 25, 26, 0.815);font-size: 17px ;}
+img {
+    width: 190px;
+    margin-left: 260px;
+    margin-right: 260px;
+}
+li {font-family:cursive;}
+p {font-family:'Gill Sans MT';}
+
+.imagen{
+    margin-left: -239px;
+}
+
+.imagen3{
+    margin-left: 620px;
+    margin-right: 90px ;
+    width: 200px;
+}
+.cuadro-boton {
+    background-color: #48c572; /* azul oscuro */
+    padding: 10px;
+    display: inline-block;
+    border-radius: 4px; /* opcional: bordes redondeados */
+    
+}
+.boton {
+    color: rgb(221, 236, 10);
+    text-decoration: none;
+    background-color: #0055aa;
+    padding: 10px 10px;
+    border-radius: 2px;
+    display: inline-block;
+}
